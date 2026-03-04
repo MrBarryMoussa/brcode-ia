@@ -29,6 +29,11 @@
     box-sizing: border-box;
 }
 
+html, body {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -38,8 +43,8 @@ body {
     background-color: var(--bg-dark);
     color: var(--text-main);
     line-height: 1.6;
-    overflow-x: hidden;
     position: relative;
+    width: 100%;
 }
 
 h1,
@@ -338,7 +343,14 @@ ul {
 }
 
 /* Code Card */
+.hero-visual {
+    width: 100%;
+    min-width: 0;
+}
+
 .visual-card {
+    width: 100%;
+    min-width: 0;
     padding: 0;
     border-radius: 12px;
     overflow: hidden;
@@ -380,6 +392,7 @@ ul {
     line-height: 1.5;
     color: #e2e8f0;
     overflow-x: auto;
+    max-width: 100%;
 }
 
 .keyword {
@@ -737,5 +750,18 @@ footer {
     .footer-content {
         flex-direction: column;
         text-align: center;
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    .logo-img {
+        height: 32px;
+    }
+
+    .contact-grid {
+        padding: 30px 15px;
+        gap: 30px;
     }
 }
